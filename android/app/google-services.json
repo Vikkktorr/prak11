@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85913914980",
+    "project_id": "prak5-d26a4",
+    "storage_bucket": "prak5-d26a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85913914980:android:d598010f12cc1563a8d971",
+        "android_client_info": {
+          "package_name": "com.example.newapp_p2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7XbzZTUae4xhy0b_aWsK8HrUd-LVILOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
